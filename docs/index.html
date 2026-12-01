@@ -125,7 +125,7 @@ ZIP package:</p>
 <pre><code># Auto-calibration: recommended for interpretation
 b.run_analysis(df, out="results/", min_support="auto")
 
-# Fixed threshold: keeps rule counts comparable across corpora
+# Fixed threshold: reproducible baseline (rule counts vary widely across corpora)
 b.run_analysis(df, out="results/", min_support=0.005)
 </code></pre>
 

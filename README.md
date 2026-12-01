@@ -54,7 +54,7 @@ print(rules[["antecedents_str", "consequents_str",
 # Full pipeline + ZIP, auto-calibrated
 b.run_analysis(df, out="results/", min_support="auto")
 
-# Fixed threshold: keeps rule counts comparable across corpora
+# Fixed threshold: reproducible baseline (rule counts vary widely across corpora)
 b.run_analysis(df, out="results/", min_support=0.005)
 ```
 
