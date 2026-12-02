@@ -1,10 +1,10 @@
 # Example Dataset and Results
 
-This folder contains an export from Scopus
+This folder contains the `Author Keywords` column of a Scopus export
 
 `data_Scopus_CSR_influence_consumer_behavior.csv`
 
-generated on 26 January 2025, containing 597 records matching the query:
+generated on 26 January 2025, with one row per record (597 records, 555 with author keywords) matching the query:
 
 ("CSR influence" OR "Corporate Social Responsibility influence") AND "consumer behavior"
 

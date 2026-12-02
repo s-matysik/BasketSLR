@@ -148,7 +148,7 @@ b.run_analysis(df, out="results/", min_support=0.005)
 
 <h2>7&nbsp;&nbsp;Reproducible example</h2>
 
-<p>The repository ships the CSR corpus (<code>examples/</code>, 597 Scopus records). With σ = 0.005 and γ = 0.3 BasketSLR yields <strong>278 frequent itemsets</strong> (151 singletons, 115 pairs, 11 triples, 1 quadruple) and <strong>138 association rules</strong>, e.g. {brand equity, brand loyalty} → {brand awareness} with lift = 52.03 – identical on every run.</p>
+<p>The repository ships the CSR corpus (<code>examples/</code>, 597 records; Author Keywords column only). With σ = 0.005 and γ = 0.3 BasketSLR yields <strong>278 frequent itemsets</strong> (151 singletons, 115 pairs, 11 triples, 1 quadruple) and <strong>138 association rules</strong>, e.g. {brand equity, brand loyalty} → {brand awareness} with lift = 52.03 – identical for identical inputs, parameters and software versions.</p>
 
 <h3>7.1 Cross-domain validation corpora</h3>
 
@@ -189,7 +189,7 @@ two constants</td></tr>
 
 <p>The suite covers ingestion and degenerate inputs, mining and the metric identities the method relies on,
 regression against every value reported in the article, and the end-to-end pipeline including byte-identical
-reproduction of the shipped outputs:</p>
+reproduction of the four analytical files shipped with the CSR example:</p>
 
 <pre><code>pip install -e ".[test]"
 pytest

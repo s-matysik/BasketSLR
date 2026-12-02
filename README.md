@@ -2,7 +2,7 @@
 
 > **BasketSLR** is a concise Python framework that applies **deterministic association rule mining (Apriori)** to author keywords from bibliographic exports (Scopus), revealing **directional dependencies and multi-item thematic patterns** that symmetric co-occurrence tools (VOSviewer, Bibliometrix) cannot capture — a complementary method for thematic mapping in systematic literature reviews (SLR).
 
-* Fully **reproducible** – Apriori + fixed sorting + seeded network layout, identical outputs on every run
+* Fully **reproducible** – Apriori + fixed sorting + seeded network layout, byte-identical CSV tables and text report for identical inputs, parameters, and software versions
 * Publications = transactions, author keywords = baskets (market-basket isomorphism)
 * **Support / confidence / lift** for every rule – confidence adds the directional dimension VOSviewer lacks
 * Built-in **iterative-halving calibration** of minimum support for corpora of any size
@@ -104,7 +104,7 @@ exports, keyword normalisation and degenerate inputs (empty corpora,
 duplicate/NaN/non-ASCII keywords), parameter validation, the
 iterative-halving support calibration, the metric identities the paper relies
 on (lift = N x association strength; directional confidence), byte-identical
-reproduction of the shipped example results, the seeded network layout, and
+reproduction of the four analytical files shipped with the CSR example (`frequency.csv`, `itemsets.csv`, `rules.csv`, `arm_report.txt`), the seeded network layout, and
 the command-line interface. Verified locally on Python 3.9 (pandas 2.3,
 mlxtend 0.23) and Python 3.11 (pandas 3.0, mlxtend 0.25); the GitHub Actions
 workflow additionally covers Python 3.10, 3.12 and 3.13 plus macOS and Windows.
